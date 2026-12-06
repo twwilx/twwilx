@@ -17,9 +17,9 @@ Here are some ideas to get you started:
 <div aligin="center"> 
 <img width="498" height="281" alt="k-on-ritsu" src="https://github.com/user-attachments/assets/509e5b5e-26df-4813-9efc-7e05b50f8f9e" />
 </div>
-_ 𝘦𝘹𝘵𝘳𝘰𝘷𝘦𝘳𝘵, 𝘢𝘯 𝘦𝘢𝘴𝘺- 𝘨𝘰𝘪𝘯𝘨 𝘱𝘦𝘳𝘴𝘰𝘯    
+𓎟 𝘦𝘹𝘵𝘳𝘰𝘷𝘦𝘳𝘵, 𝘢𝘯 𝘦𝘢𝘴𝘺- 𝘨𝘰𝘪𝘯𝘨 𝘱𝘦𝘳𝘴𝘰𝘯    𓂃ﾟ   𝜗𝜚
 
-_ 𝘭𝘰𝘷𝘦 2 𝘵𝘢𝘭𝘬 & 𝘮𝘢𝘬𝘦 𝘯𝘦𝘸 𝘧𝘳𝘪𝘦𝘯𝘥𝘴 <3                        
+𓎟 𝘭𝘰𝘷𝘦 2 𝘵𝘢𝘭𝘬 & 𝘮𝘢𝘬𝘦 𝘯𝘦𝘸 𝘧𝘳𝘪𝘦𝘯𝘥𝘴 <3                        
    
 
 
