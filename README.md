@@ -17,3 +17,13 @@ Here are some ideas to get you started:
 <div aligin="center"> 
 <img width="498" height="281" alt="k-on-ritsu" src="https://github.com/user-attachments/assets/509e5b5e-26df-4813-9efc-7e05b50f8f9e" />
 </div>
+ _ extrovert, an easy- going person 
+
+ _ love 2 talk & make new friends  <3
+   
+
+
+                      end    ╱|、
+                            (˚ˎ 。7  
+                             |、˜〵   
+                             じしˍ,)ノ
